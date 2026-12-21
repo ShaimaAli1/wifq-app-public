@@ -1,0 +1,152 @@
+﻿"""إضافة شعار عالميّ أعلى كلّ الشاشات في app.py"""
+from pathlib import Path
+import shutil
+import datetime
+
+APP_PY = Path("src/ui/app.py")
+
+ts = datetime.datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+backup = APP_PY.with_name(f"app.py.bak_pre_global_header_{ts}")
+shutil.copy2(APP_PY, backup)
+print(f"Backup: {backup.name}")
+
+new_content = '''"""
+src/ui/app.py
+=============
+نقطة الدخول لـ Component 10 - منصة وفق.
+"""
+import sys
+import base64
+from pathlib import Path
+import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).parent))
+
+LOGO_PATH = Path(__file__).parent / "assets" / "logo.png"
+
+# ════════════════════════════════════════════════════════════
+# set_page_config أوّل أمر من Streamlit
+# ════════════════════════════════════════════════════════════
+st.set_page_config(
+    page_title="وِفق - Wifq",
+    page_icon=str(LOGO_PATH) if LOGO_PATH.exists() else "⚖️",
+    layout="centered",
+    initial_sidebar_state="collapsed",
+)
+
+# ════════════════════════════════════════════════════════════
+# CSS - إخفاء الشريط الجانبيّ + تنسيق الشعار
+# ════════════════════════════════════════════════════════════
+st.markdown(
+    """
+    <style>
+    [data-testid="stSidebar"] { display: none !important; }
+    [data-testid="collapsedControl"] { display: none !important; }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+# ════════════════════════════════════════════════════════════
+# استيراد session والصفحات
+# ════════════════════════════════════════════════════════════
+from session import (
+    init_session,
+    LOGIN, MODE_SELECT, USER_INFO, GENERAL_CHAT,
+    UPLOAD, DASHBOARD, CONTRACT_CHAT,
+)
+from pages import login as login_page
+from pages import mode_select as mode_select_page
+from pages import user_info as user_info_page
+from pages import general_chat as general_chat_page
+from pages import upload as upload_page
+from pages import dashboard as dashboard_page
+from pages import contract_chat as contract_chat_page
+
+# ════════════════════════════════════════════════════════════
+# تحميل الشعار كـ base64
+# ════════════════════════════════════════════════════════════
+@st.cache_data
+def _load_logo_b64() -> str:
+    if LOGO_PATH.exists():
+        return base64.b64encode(LOGO_PATH.read_bytes()).decode("ascii")
+    return ""
+
+_LOGO_B64 = _load_logo_b64()
+
+# ════════════════════════════════════════════════════════════
+# تهيئة الحالة
+# ════════════════════════════════════════════════════════════
+init_session()
+
+# ════════════════════════════════════════════════════════════
+# 🔵 شعار عالميّ أعلى كلّ الشاشات (جديد)
+# يظهر قبل محتوى أيّ شاشة - من login إلى contract_chat
+# ════════════════════════════════════════════════════════════
+if _LOGO_B64:
+    st.markdown(
+        f"""
+        <div style="text-align: center; padding: 1.5rem 0 0.8rem 0;">
+            <img src="data:image/png;base64,{_LOGO_B64}"
+                 style="height: 6rem; max-width: 90%; object-fit: contain;"
+                 alt="وِفق" />
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+# ════════════════════════════════════════════════════════════
+# Router
+# ════════════════════════════════════════════════════════════
+SCREEN_RENDERERS = {
+    LOGIN: login_page.render,
+    MODE_SELECT: mode_select_page.render,
+    USER_INFO: user_info_page.render,
+    GENERAL_CHAT: general_chat_page.render,
+    UPLOAD: upload_page.render,
+    DASHBOARD: dashboard_page.render,
+    CONTRACT_CHAT: contract_chat_page.render,
+}
+
+current = st.session_state.current_screen
+renderer = SCREEN_RENDERERS.get(current)
+
+if renderer is None:
+    st.error(f"شاشة غير معروفة: {current}")
+    if st.button("العودة إلى تسجيل الدخول"):
+        st.session_state.current_screen = LOGIN
+        st.rerun()
+else:
+    renderer()
+
+# ════════════════════════════════════════════════════════════
+# Footer
+# ════════════════════════════════════════════════════════════
+if st.session_state.get("logged_in"):
+    logo_img = (
+        f'<img src="data:image/png;base64,{_LOGO_B64}" '
+        f'style="height: 2.2rem; vertical-align: middle; margin: 0 0.4rem;" '
+        f'alt="وِفق" />'
+        if _LOGO_B64 else '⚖️ منصّة <strong style="color: #d4a017;">وِفق</strong>'
+    )
+    st.markdown(
+        f"""
+        <div style="margin-top: 3rem; padding: 1rem 0; 
+                    border-top: 1px solid rgba(255, 255, 255, 0.06); 
+                    text-align: center; color: #6b7280; 
+                    font-size: 0.78rem; direction: rtl; line-height: 1.8;">
+            {logo_img} · مشروع تخرّج في الذكاء الاصطناعي · 2026<br>
+            <span style="font-size: 0.72rem; opacity: 0.85;">نظام تحليل قانوني مبني على RAG وعتبات قانونية موثّقة</span>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+'''
+
+APP_PY.write_text(new_content, encoding="utf-8")
+print(f"OK: app.py rewritten ({len(new_content)} chars)")
+print()
+print("DONE. الشعار سيظهر أعلى كلّ شاشة.")
+print()
+print("⚠️  ستلاحظين تكراراً مؤقّتاً في mode_select (شعار عالميّ + 'وِفق' القديم).")
+print("    سننظّفه عند مراجعة pages/mode_select.py.")

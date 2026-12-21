@@ -1,0 +1,356 @@
+{
+  "overall": {
+    "contract_id": "Overall",
+    "total": 147,
+    "compliant": 79,
+    "non_compliant": 2,
+    "unverifiable": 66,
+    "abstention_rate": 0.4489795918367347,
+    "ar_decomposition_count": {
+      "AR_dict": 53,
+      "AR_context": 5,
+      "AR_unit": 2,
+      "AR_other": 6
+    },
+    "ar_dict_pct": 0.803030303030303,
+    "ar_context_pct": 0.07575757575757576,
+    "ar_unit_pct": 0.030303030303030304,
+    "ar_other_pct": 0.09090909090909091,
+    "non_unverifiable_count": 81,
+    "selective_correct_count": 81,
+    "selective_accuracy": 1.0,
+    "engineering_checked": 65,
+    "engineering_consistent": 65,
+    "engineering_correctness": 1.0,
+    "engineering_bugs": [],
+    "non_recomputable_operators": {
+      "ll84_rate_check": 14,
+      "min_x_monthly_wage": 2
+    },
+    "ar_other_samples": [
+      {
+        "contract_id": "contract3",
+        "arabic_key": "مدة_الخدمة_للثلث",
+        "reason": "Range threshold (2-5 سنوات) — Verifier v1 single-value فقط"
+      },
+      {
+        "contract_id": "contract3",
+        "arabic_key": "مدة_الخدمة_للثلثين",
+        "reason": "Range threshold (5-10 سنوات) — Verifier v1 single-value فقط"
+      },
+      {
+        "contract_id": "contract3",
+        "arabic_key": "مدة_الخدمة_للمكافأة_الكاملة",
+        "reason": "Conditional threshold (>=10 سنوات) — Verifier v1 single-value فقط"
+      },
+      {
+        "contract_id": "contract4",
+        "arabic_key": "مدة_الخدمة_للثلث",
+        "reason": "Range threshold (2-5 سنوات) — Verifier v1 single-value فقط"
+      },
+      {
+        "contract_id": "contract4",
+        "arabic_key": "مدة_الخدمة_للثلثين",
+        "reason": "Range threshold (5-10 سنوات) — Verifier v1 single-value فقط"
+      },
+      {
+        "contract_id": "contract4",
+        "arabic_key": "مدة_الخدمة_للمكافأة_الكاملة",
+        "reason": "Conditional threshold (>=10 سنوات) — Verifier v1 single-value فقط"
+      }
+    ]
+  },
+  "per_contract": {
+    "contract1": {
+      "contract_id": "contract1",
+      "total": 16,
+      "compliant": 8,
+      "non_compliant": 0,
+      "unverifiable": 8,
+      "abstention_rate": 0.5,
+      "ar_decomposition_count": {
+        "AR_dict": 7,
+        "AR_context": 0,
+        "AR_unit": 1,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.875,
+      "ar_context_pct": 0.0,
+      "ar_unit_pct": 0.125,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 8,
+      "selective_correct_count": 8,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 6,
+      "engineering_consistent": 6,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "ll84_rate_check": 2
+      }
+    },
+    "contract2": {
+      "contract_id": "contract2",
+      "total": 15,
+      "compliant": 7,
+      "non_compliant": 0,
+      "unverifiable": 8,
+      "abstention_rate": 0.5333333333333333,
+      "ar_decomposition_count": {
+        "AR_dict": 7,
+        "AR_context": 1,
+        "AR_unit": 0,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.875,
+      "ar_context_pct": 0.125,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 7,
+      "selective_correct_count": 7,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 5,
+      "engineering_consistent": 5,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "ll84_rate_check": 2
+      }
+    },
+    "contract3": {
+      "contract_id": "contract3",
+      "total": 22,
+      "compliant": 15,
+      "non_compliant": 0,
+      "unverifiable": 7,
+      "abstention_rate": 0.3181818181818182,
+      "ar_decomposition_count": {
+        "AR_dict": 4,
+        "AR_context": 0,
+        "AR_unit": 0,
+        "AR_other": 3
+      },
+      "ar_dict_pct": 0.5714285714285714,
+      "ar_context_pct": 0.0,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.42857142857142855,
+      "ar_other_samples": [
+        {
+          "contract_id": "contract3",
+          "arabic_key": "مدة_الخدمة_للثلث",
+          "reason": "Range threshold (2-5 سنوات) — Verifier v1 single-value فقط"
+        },
+        {
+          "contract_id": "contract3",
+          "arabic_key": "مدة_الخدمة_للثلثين",
+          "reason": "Range threshold (5-10 سنوات) — Verifier v1 single-value فقط"
+        },
+        {
+          "contract_id": "contract3",
+          "arabic_key": "مدة_الخدمة_للمكافأة_الكاملة",
+          "reason": "Conditional threshold (>=10 سنوات) — Verifier v1 single-value فقط"
+        }
+      ],
+      "non_unverifiable_count": 15,
+      "selective_correct_count": 15,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 12,
+      "engineering_consistent": 12,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "min_x_monthly_wage": 1,
+        "ll84_rate_check": 2
+      }
+    },
+    "contract4": {
+      "contract_id": "contract4",
+      "total": 21,
+      "compliant": 12,
+      "non_compliant": 2,
+      "unverifiable": 7,
+      "abstention_rate": 0.3333333333333333,
+      "ar_decomposition_count": {
+        "AR_dict": 4,
+        "AR_context": 0,
+        "AR_unit": 0,
+        "AR_other": 3
+      },
+      "ar_dict_pct": 0.5714285714285714,
+      "ar_context_pct": 0.0,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.42857142857142855,
+      "ar_other_samples": [
+        {
+          "contract_id": "contract4",
+          "arabic_key": "مدة_الخدمة_للثلث",
+          "reason": "Range threshold (2-5 سنوات) — Verifier v1 single-value فقط"
+        },
+        {
+          "contract_id": "contract4",
+          "arabic_key": "مدة_الخدمة_للثلثين",
+          "reason": "Range threshold (5-10 سنوات) — Verifier v1 single-value فقط"
+        },
+        {
+          "contract_id": "contract4",
+          "arabic_key": "مدة_الخدمة_للمكافأة_الكاملة",
+          "reason": "Conditional threshold (>=10 سنوات) — Verifier v1 single-value فقط"
+        }
+      ],
+      "non_unverifiable_count": 14,
+      "selective_correct_count": 14,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 12,
+      "engineering_consistent": 12,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "ll84_rate_check": 2
+      }
+    },
+    "contract5": {
+      "contract_id": "contract5",
+      "total": 12,
+      "compliant": 4,
+      "non_compliant": 0,
+      "unverifiable": 8,
+      "abstention_rate": 0.6666666666666666,
+      "ar_decomposition_count": {
+        "AR_dict": 7,
+        "AR_context": 0,
+        "AR_unit": 1,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.875,
+      "ar_context_pct": 0.0,
+      "ar_unit_pct": 0.125,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 4,
+      "selective_correct_count": 4,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 4,
+      "engineering_consistent": 4,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {}
+    },
+    "contract6": {
+      "contract_id": "contract6",
+      "total": 14,
+      "compliant": 7,
+      "non_compliant": 0,
+      "unverifiable": 7,
+      "abstention_rate": 0.5,
+      "ar_decomposition_count": {
+        "AR_dict": 6,
+        "AR_context": 1,
+        "AR_unit": 0,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.8571428571428571,
+      "ar_context_pct": 0.14285714285714285,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 7,
+      "selective_correct_count": 7,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 5,
+      "engineering_consistent": 5,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "ll84_rate_check": 2
+      }
+    },
+    "contract7": {
+      "contract_id": "contract7",
+      "total": 13,
+      "compliant": 7,
+      "non_compliant": 0,
+      "unverifiable": 6,
+      "abstention_rate": 0.46153846153846156,
+      "ar_decomposition_count": {
+        "AR_dict": 5,
+        "AR_context": 1,
+        "AR_unit": 0,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.8333333333333334,
+      "ar_context_pct": 0.16666666666666666,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 7,
+      "selective_correct_count": 7,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 5,
+      "engineering_consistent": 5,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "ll84_rate_check": 2
+      }
+    },
+    "contract8": {
+      "contract_id": "contract8",
+      "total": 23,
+      "compliant": 13,
+      "non_compliant": 0,
+      "unverifiable": 10,
+      "abstention_rate": 0.43478260869565216,
+      "ar_decomposition_count": {
+        "AR_dict": 9,
+        "AR_context": 1,
+        "AR_unit": 0,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.9,
+      "ar_context_pct": 0.1,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 13,
+      "selective_correct_count": 13,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 10,
+      "engineering_consistent": 10,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {
+        "ll84_rate_check": 2,
+        "min_x_monthly_wage": 1
+      }
+    },
+    "contract9": {
+      "contract_id": "contract9",
+      "total": 11,
+      "compliant": 6,
+      "non_compliant": 0,
+      "unverifiable": 5,
+      "abstention_rate": 0.45454545454545453,
+      "ar_decomposition_count": {
+        "AR_dict": 4,
+        "AR_context": 1,
+        "AR_unit": 0,
+        "AR_other": 0
+      },
+      "ar_dict_pct": 0.8,
+      "ar_context_pct": 0.2,
+      "ar_unit_pct": 0.0,
+      "ar_other_pct": 0.0,
+      "ar_other_samples": [],
+      "non_unverifiable_count": 6,
+      "selective_correct_count": 6,
+      "selective_accuracy": 1.0,
+      "engineering_checked": 6,
+      "engineering_consistent": 6,
+      "engineering_correctness": 1.0,
+      "engineering_bugs": [],
+      "non_recomputable_operators": {}
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "exported_at_utc": "2026-08-04T14:33:42.834325+00:00",
+  "source_table": "article_thresholds",
+  "total_thresholds": 27,
+  "unique_articles_covered": 15,
+  "all_verified_by_human": true,
+  "thresholds": [
+    {
+      "id": 34,
+      "chunk_id": "LL_104",
+      "canonical_field": "max_weekly_working_days",
+      "operator": "max",
+      "value": 6,
+      "unit": "days",
+      "source_quote": "يوم الجمعة يوم الراحة الأسبوعية لجميع العمال. يكون يوم الراحة الأسبوعية بأجر كامل، ولا يقل عن أربع وعشرين ساعة متتالية",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-21T01:06:17.844704+00:00"
+    },
+    {
+      "id": 12,
+      "chunk_id": "LL_107",
+      "canonical_field": "overtime_pay_premium_rate",
+      "operator": "min",
+      "value": 50,
+      "unit": "percent",
+      "source_quote": "يجب على صاحب العمل أن يدفع للعامل أجراً إضافيًا عن ساعات العمل الإضافية يوازي أجر الساعة مضافاً إليه (50%) من أجره الأساسي",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-04-24T23:09:09.932597+00:00"
+    },
+    {
+      "id": 5,
+      "chunk_id": "LL_109",
+      "canonical_field": "annual_leave_days_base",
+      "operator": "min",
+      "value": 21,
+      "unit": "days",
+      "source_quote": "يستحق العامل عن كل عام إجازة سنوية لا تقل مدتها عن واحد وعشرين يوماً",
+      "applies_when": {
+        "service_years_lt": 5
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:17.329615+00:00"
+    },
+    {
+      "id": 6,
+      "chunk_id": "LL_109",
+      "canonical_field": "annual_leave_days_after_five_years",
+      "operator": "min",
+      "value": 30,
+      "unit": "days",
+      "source_quote": "تُزاد إلى مدة لا تقل عن ثلاثين يوماً إذا أمضى العامل في خدمة صاحب العمل خمس سنوات متصلة",
+      "applies_when": {
+        "service_years_gte": 5
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:17.729869+00:00"
+    },
+    {
+      "id": 14,
+      "chunk_id": "LL_109",
+      "canonical_field": "leave_notification_notice_period",
+      "operator": "min",
+      "value": 30,
+      "unit": "days",
+      "source_quote": "وعليه إشعار العامل بالميعاد المحدد لتمتعه بالإجازة بوقت كافٍ لا يقل عن ثلاثين يوماً",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-04-26T05:18:22.110917+00:00"
+    },
+    {
+      "id": 27,
+      "chunk_id": "LL_113",
+      "canonical_field": "marriage_leave_min_days",
+      "operator": "min",
+      "value": 5,
+      "unit": "days",
+      "source_quote": "للعامل الحق في إجازة بأجر كامل لمدة (خمسة) أيام عند زواجه",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:37:49.343988+00:00"
+    },
+    {
+      "id": 28,
+      "chunk_id": "LL_113",
+      "canonical_field": "family_death_leave_min_days",
+      "operator": "min",
+      "value": 5,
+      "unit": "days",
+      "source_quote": "خمسة أيام في حالة وفاة زوجه أو أحد أصوله أو فروعه",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:37:49.343988+00:00"
+    },
+    {
+      "id": 29,
+      "chunk_id": "LL_113",
+      "canonical_field": "sibling_death_leave_min_days",
+      "operator": "min",
+      "value": 3,
+      "unit": "days",
+      "source_quote": "ثلاثة أيام في حالة وفاة الأخ أو الأخت",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:37:49.343988+00:00"
+    },
+    {
+      "id": 30,
+      "chunk_id": "LL_113",
+      "canonical_field": "child_birth_leave_min_days",
+      "operator": "min",
+      "value": 3,
+      "unit": "days",
+      "source_quote": "ثلاثة أيام في حالة ولادة مولود له خلال (سبعة) أيام من تاريخ الولادة",
+      "applies_when": {
+        "gender": "ذكر"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:37:49.343988+00:00"
+    },
+    {
+      "id": 8,
+      "chunk_id": "LL_117",
+      "canonical_field": "sick_leave_full_pay_days",
+      "operator": "min",
+      "value": 30,
+      "unit": "days",
+      "source_quote": "إجازة مرضية بأجر عن الثلاثين يوماً الأولى",
+      "applies_when": {
+        "pay_rate": "100_percent",
+        "sick_leave_tier": 1
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:18.476053+00:00"
+    },
+    {
+      "id": 9,
+      "chunk_id": "LL_117",
+      "canonical_field": "sick_leave_three_quarters_pay_days",
+      "operator": "min",
+      "value": 60,
+      "unit": "days",
+      "source_quote": "بثلاثة أرباع الأجر عن الستين يوماً التالية",
+      "applies_when": {
+        "pay_rate": "75_percent",
+        "sick_leave_tier": 2
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:18.863745+00:00"
+    },
+    {
+      "id": 10,
+      "chunk_id": "LL_117",
+      "canonical_field": "sick_leave_unpaid_days",
+      "operator": "min",
+      "value": 30,
+      "unit": "days",
+      "source_quote": "دون أجر للثلاثين يوماً التي تلي ذلك",
+      "applies_when": {
+        "pay_rate": "0_percent",
+        "sick_leave_tier": 3
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:19.275282+00:00"
+    },
+    {
+      "id": 16,
+      "chunk_id": "LL_151",
+      "canonical_field": "maternity_leave_total_weeks",
+      "operator": "min",
+      "value": 12,
+      "unit": "weeks",
+      "source_quote": "للمرأة العاملة الحق في إجازة وضع بأجر كامل لمدة (اثني عشر) أسبوعاً",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-13T23:13:48.141724+00:00"
+    },
+    {
+      "id": 33,
+      "chunk_id": "LL_151",
+      "canonical_field": "maternity_leave_pre_delivery_max_weeks",
+      "operator": "max",
+      "value": 4,
+      "unit": "weeks",
+      "source_quote": "ولها أن توزع الأسابيع الستة المتبقية وفق ما تراه، ابتداءً من أربعة أسابيع قبل التاريخ المرجح للوضع",
+      "applies_when": {
+        "gender": "أنثى"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-21T01:06:17.844704+00:00"
+    },
+    {
+      "id": 23,
+      "chunk_id": "LL_154",
+      "canonical_field": "breastfeeding_break_maximum_hours",
+      "operator": "max",
+      "value": 1,
+      "unit": "hours",
+      "source_quote": "أن تأخذ بقصد إرضاع مولودها فترة أو فترات للاستراحة لا تزيد في مجموعها على الساعة في اليوم الواحد",
+      "applies_when": {
+        "gender": "أنثى"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-15T00:55:10.956313+00:00"
+    },
+    {
+      "id": 17,
+      "chunk_id": "LL_160",
+      "canonical_field": "iddah_minimum_days_muslim",
+      "operator": "min",
+      "value": 130,
+      "unit": "days",
+      "source_quote": "للمرأة العاملة المسلمة التي يتوفى زوجها الحق في إجازة عدة بأجر كامل لمدة لا تقل عن أربعة أشهر وعشرة أيام من تاريخ الوفاة",
+      "applies_when": {
+        "religion": "مسلم"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-14T00:26:33.95082+00:00"
+    },
+    {
+      "id": 18,
+      "chunk_id": "LL_160",
+      "canonical_field": "iddah_minimum_days_non_muslim",
+      "operator": "min",
+      "value": 15,
+      "unit": "days",
+      "source_quote": "للمرأة العاملة غير المسلمة التي يتوفى زوجها الحق في إجازة بأجر كامل لمدة خمسة عشر يوماً",
+      "applies_when": {
+        "religion": "غير مسلم"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-14T00:26:33.95082+00:00"
+    },
+    {
+      "id": 1,
+      "chunk_id": "LL_53",
+      "canonical_field": "probation_period_max_total",
+      "operator": "max_extended",
+      "value": 180,
+      "unit": "days",
+      "source_quote": "على ألا يزيد مجموع المدة في جميع الأحوال على (مائة وثمانين) يوماً",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:15.806025+00:00"
+    },
+    {
+      "id": 4,
+      "chunk_id": "LL_75",
+      "canonical_field": "notice_period_days_non_monthly_wage",
+      "operator": "min",
+      "value": 30,
+      "unit": "days",
+      "source_quote": "إذا كان العقد غير محدد المدة وكان الأجر لا يدفع شهرياً، فيجب أن يوجه الطرف الذي سيُنهي العقد بناءً على سبب مشروع - سواء كان العامل أو صاحب العمل - إشعاراً كتابياً بذلك للطرف الآخر قبل (ثلاثين) يوماً على الأقل من تاريخ الإنهاء",
+      "applies_when": {
+        "contract_type": "غير_محدد_المدة",
+        "wage_frequency": "non_monthly"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:16.909638+00:00"
+    },
+    {
+      "id": 3,
+      "chunk_id": "LL_75",
+      "canonical_field": "notice_period_days_indefinite_monthly",
+      "operator": "min",
+      "value": 60,
+      "unit": "days",
+      "source_quote": "إذا كان الإنهاء من طرف صاحب العمل، فيجب عليه أن يوجه إشعاراً كتابياً بذلك للعامل قبل (ستين) يوماً على الأقل من تاريخ الإنهاء",
+      "applies_when": {
+        "contract_type": "غير_محدد_المدة",
+        "wage_frequency": "monthly"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-04-24T21:06:16.499957+00:00"
+    },
+    {
+      "id": 32,
+      "chunk_id": "LL_77",
+      "canonical_field": "termination_compensation_floor",
+      "operator": "min_x_monthly_wage",
+      "value": 2,
+      "unit": "months",
+      "source_quote": "وفي جميع الأحوال لا تقل التعويضات الواردة في هذه المادة عن أجر شهرين",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T03:43:33.056868+00:00"
+    },
+    {
+      "id": 24,
+      "chunk_id": "LL_83",
+      "canonical_field": "non_compete_max_years",
+      "operator": "max",
+      "value": 2,
+      "unit": "years",
+      "source_quote": "يجب ألا تزيد مدته على سنتين من تاريخ انتهاء العلاقة بين الطرفين",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:13:58.727055+00:00"
+    },
+    {
+      "id": 25,
+      "chunk_id": "LL_87",
+      "canonical_field": "full_eosb_after_marriage_min_months",
+      "operator": "min",
+      "value": 6,
+      "unit": "months",
+      "source_quote": "تستحقها العاملة إذا أنهت العقد خلال ستة أشهر من تاريخ عقد زواجها",
+      "applies_when": {
+        "gender": "أنثى"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:24:09.326125+00:00"
+    },
+    {
+      "id": 26,
+      "chunk_id": "LL_87",
+      "canonical_field": "full_eosb_after_birth_min_months",
+      "operator": "min",
+      "value": 3,
+      "unit": "months",
+      "source_quote": "تستحقها العاملة إذا أنهت العقد ... ثلاثة أشهر من تاريخ وضعها",
+      "applies_when": {
+        "gender": "أنثى"
+      },
+      "verified_by_human": true,
+      "created_at": "2026-05-15T02:24:09.326125+00:00"
+    },
+    {
+      "id": 19,
+      "chunk_id": "LL_88",
+      "canonical_field": "settlement_employer_initiated_max",
+      "operator": "max",
+      "value": 1,
+      "unit": "weeks",
+      "source_quote": "إذا انتهت خدمة العامل وجب على صاحب العمل دفع أجره وتصفية حقوقه خلال أسبوع - على الأكثر - من تاريخ انتهاء العلاقة العقدية",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T00:04:44.904308+00:00"
+    },
+    {
+      "id": 20,
+      "chunk_id": "LL_88",
+      "canonical_field": "settlement_worker_initiated_max",
+      "operator": "max",
+      "value": 2,
+      "unit": "weeks",
+      "source_quote": "أما إذا كان العامل هو الذي أنهى العقد ، وجب على صاحب العمل تصفية حقوقه كاملة خلال مدة لا تزيد على أسبوعين",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-05-15T00:04:44.904308+00:00"
+    },
+    {
+      "id": 11,
+      "chunk_id": "LL_98",
+      "canonical_field": "max_daily_working_hours",
+      "operator": "max",
+      "value": 8,
+      "unit": "hours",
+      "source_quote": "لا يجوز تشغيل العامل تشغيلاً فعلياً أكثر من ثماني ساعات في اليوم الواحد",
+      "applies_when": null,
+      "verified_by_human": true,
+      "created_at": "2026-04-24T23:09:09.567297+00:00"
+    }
+  ]
+}

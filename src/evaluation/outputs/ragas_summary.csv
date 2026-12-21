@@ -1,0 +1,4 @@
+﻿metric,mean,median,min,max,n
+faithfulness,0.8111,1.0000,0.0000,1.0000,9
+context_precision,0.4028,0.3750,0.0000,1.0000,9
+context_recall,0.6741,0.6667,0.0000,1.0000,9

@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "timestamp": "2026-07-12T02:51:18.100704",
+  "system": "labor-chatbot — Multi-dimensional Rubric Evaluation (Component 9)",
+  "model": "Claude (via ask_legal_question)",
+  "matching_cascade": {
+    "tier1_strict": true,
+    "tier2_normalized": true,
+    "tier3_root": false
+  },
+  "evaluation_modes_available": [
+    "binary",
+    "rubric"
+  ],
+  "new_criterion_types_v2": [
+    "required_concepts",
+    "article_topic_mapping",
+    "structure_check",
+    "forbidden_invented_articles",
+    "context_validation"
+  ],
+  "criteria_changes_from_v1.1": {
+    "Q3-B.must_contain_all": "['إنهاء'] → [['إنهاء','انتهاء']] (synonym group)",
+    "justification": "Saudi Labor Law itself uses both: Art.74 (انتهاء), Art.75 (إنهاء)"
+  },
+  "v2_additions": {
+    "Q-COMPLEX-1": "supervisor scenario — Egyptian male, fixed-term, wrongful termination",
+    "Q-COMPLEX-2": "Saudi female, maternity leave (gender personalization test)",
+    "Q-COMPLEX-3": "Saudi male, resignation 6 years (context_validation inverse proof)"
+  },
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "pass_rate": 100.0,
+  "results": [
+    {
+      "id": "Q3-A",
+      "question": "ما حقوقي عند انتهاء عقدي؟",
+      "user_info": {
+        "gender": "ذكر",
+        "role": "موظف",
+        "nationality": "سعودي",
+        "sector": "خاص",
+        "contract_type": "محدد المدة",
+        "service_duration": "3 سنوات"
+      },
+      "eval_context": null,
+      "answer": "📌 **الإجابة المباشرة:**\nعند انتهاء عقدك المحدد المدة (بعد 3 سنوات خدمة)، يحق لك ما يلي: إذا انتهى العقد بانقضاء مدته الأصلية دون إنهاء مسبق، فهذا انتهاء طبيعي مشروع. أما إذا أنهى صاحب العمل العقد **قبل** انتهاء مدته لسبب غير مشروع، فيحق لك تعويض يعادل **أجر المدة الباقية من العقد** كاملة.\n\n📖 **الاستناد النظامي:**\n\n- **المادة 74** (نظام العمل - الباب الخامس: علاقات العمل، الفصل الثالث: انتهاء عقد العمل):\n\"ينتهي عقد العمل في أي من الأحوال الآتية: ... 2. إذا انتهت المدة المحددة في العقد، ما لم يكن العقد قد تجدد صراحة وفق أحكام هذا النظام؛ فيستمر إلى أجله.\"\n\n- **المادة 55** (نظام العمل - الباب الخامس، الفصل الأول: عقد العمل):\n\"ينتهي عقد العمل المحدد المدة بانقضاء مدته، فإذا استمر طرفاه في تنفيذه عُدّ العقد مجدداً لمدة غير محددة... فإن تعدد التجديد ثلاث مرات متتالية، أو بلغت مدة العقد الأصلي مع مدة التجديد أربع سنوات أيهما أقل واستمر الطرفان في تنفيذه؛ تحوّل العقد إلى عقد غير محدد المدة.\"\n\n- **المادة 77** (نظام العمل - الباب الخامس، الفصل الثالث):\n\"ما لم يتضمن العقد تعويضاً محدداً مقابل إنهائه من أحد الطرفين لسبب غير مشروع، يستحق الطرف المتضرر من إنهاء العقد تعويضاً على النحو الآتي: ... 2. أجر المدة الباقية من العقد إذا كان العقد محدد المدة. 3. يجب ألا يقل التعويض المشار إليه في الفقرتين (1) و(2) من هذه المادة عن أجر العامل لمدة شهرين.\"\n\n🔗 **المواد المرتبطة:**\n- **المادة 85**: تنظم استحقاق مكافأة نهاية الخدمة في حال الاستقالة (ثلث المكافأة من سنتين إلى 5 سنوات، وثلثاها من 5 إلى 10 سنوات).\n\n⚠️ **تنبيهات ق",
+      "mode": "general",
+      "num_sources": 8,
+      "criteria_description": "تخصيص: محدد المدة → ذكر تجديد/55 + مكافأة",
+      "evaluation": {
+        "mode": "binary",
+        "checks": [
+          [
+            "must_contain_any",
+            true,
+            "وُجد: ['محدد المدة[tier1_strict]', 'المادة 55[tier1_strict]', '55[tier1_strict]', 'تجديد[tier1_strict]']"
+          ],
+          [
+            "must_contain 'مكافأة'",
+            true,
+            "موجود [tier1_strict]"
+          ]
+        ],
+        "num_checks": 2,
+        "num_passed": 2,
+        "passed": true
+      }
+    }
+  ]
+}

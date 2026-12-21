@@ -1,0 +1,62 @@
+{
+  "n_contracts": 9,
+  "n_runs_per_contract": 5,
+  "total_executions": 45,
+  "all_reproducible": true,
+  "per_contract": {
+    "contract1": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "0759c94193210d38fb6a93fc3fbbda7d76bada14c3c216257165edab9273994f"
+    },
+    "contract2": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "edcb25a540f742c1f1415ead8a058211d4aedfec8c8ab98dc89ffcf786ce110b"
+    },
+    "contract3": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "37373e5f9eebcb8d069a4fd533af0b7a4af74e39a0f935aa3cc611fd9d74bc92"
+    },
+    "contract4": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "119af50f1240a812777f8f3cf664e0493656019772569058a86dcd479073d8b0"
+    },
+    "contract5": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "007b2ace087597a682e219d9a0e199db6415c6313271e803a0012515b4c10792"
+    },
+    "contract6": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "f2d2b7cdec72dd28b2b41aae159b22590ddc8fea0781d35cffa09e72631cf071"
+    },
+    "contract7": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "d1918ec336b175e309e2646b6d8220b9fed8f8cbf947f4c892c4a8de61235e57"
+    },
+    "contract8": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "9df585996f7565e2f4b22cb8b6eb0568bb872ca4880fb057e196ecd1d056cdc4"
+    },
+    "contract9": {
+      "runs": 5,
+      "identical_across_runs": true,
+      "distinct_digests": 1,
+      "digest": "b17b6f744255388ba812bc659017432091509bfbc554efbfffd419720c032fc8"
+    }
+  }
+}

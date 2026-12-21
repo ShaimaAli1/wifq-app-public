@@ -1,0 +1,12 @@
+# === Core ===
+streamlit==1.45.0
+python-dotenv==1.1.0
+# === LLM APIs ===
+anthropic==0.52.0
+openai==1.82.0
+# === Database ===
+supabase==2.30.0
+# === Utilities ===
+Pillow==10.4.0
+PyPDF2==3.0.1
+pandas==2.3.3

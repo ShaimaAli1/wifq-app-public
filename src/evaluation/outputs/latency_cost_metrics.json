@@ -1,0 +1,390 @@
+{
+  "aggregate": {
+    "n_questions": 9,
+    "n_runs_total": 18,
+    "model": "claude-sonnet-4-20250514",
+    "retrieval_latency_ms": {
+      "mean": 7166.954205555359,
+      "median": 6857.622449995688,
+      "p90": 8077.552300004754,
+      "p95": 8150.396400000318,
+      "max": 10955.30869999493,
+      "n": 18
+    },
+    "generation_latency_ms": {
+      "mean": 10356.371833334075,
+      "median": 10875.148600000102,
+      "p90": 12675.605900003575,
+      "p95": 13436.646699999983,
+      "max": 13483.022499996878,
+      "n": 18
+    },
+    "total_latency_ms": {
+      "mean": 17523.326038889434,
+      "median": 18408.480349997262,
+      "p90": 19521.517599998333,
+      "p95": 20069.539000003715,
+      "max": 21560.574800001632,
+      "n": 18
+    },
+    "cost_per_query_usd": {
+      "mean": 0.03242076888888889,
+      "median": 0.032787609999999995,
+      "p90": 0.03638716,
+      "p95": 0.03654806,
+      "max": 0.03682216,
+      "n": 18
+    },
+    "input_tokens_per_query": {
+      "mean": 7574.777777777777,
+      "median": 7603.0,
+      "p90": 8189,
+      "p95": 8288,
+      "max": 8794,
+      "n": 18
+    },
+    "output_tokens_per_query": {
+      "mean": 646.3888888888889,
+      "median": 691.0,
+      "p90": 805,
+      "p95": 806,
+      "max": 834,
+      "n": 18
+    },
+    "system_chars_per_call": {
+      "mean": 11744.055555555555,
+      "median": 11678.5,
+      "p90": 12758,
+      "p95": 12930,
+      "max": 13709,
+      "n": 18
+    },
+    "totals": {
+      "total_input_tokens": 136346,
+      "total_output_tokens": 11635,
+      "total_embedding_tokens": 542,
+      "total_generation_cost_usd": 0.583563,
+      "total_retrieval_cost_usd": 1.0840000000000001e-05,
+      "total_cost_usd": 0.58357384
+    },
+    "config": {
+      "edition": "production-faithful (monkey-patch)",
+      "n_warmup_per_question": 0,
+      "n_runs_per_question": 2,
+      "budget_cap_usd": 0.9,
+      "max_output_tokens": 2000,
+      "temperature": 0.3,
+      "price_claude_input_per_1M": 3.0,
+      "price_claude_output_per_1M": 15.0,
+      "price_embedding_input_per_1M": 0.02
+    }
+  },
+  "per_question": [
+    {
+      "q_idx": 1,
+      "question_preview": "ما الحد الأقصى لفترة التجربة في نظام العمل السعودي؟",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 10955.30869999493,
+          "generation_latency_ms": 7392.173700005515,
+          "total_latency_ms": 18347.482400000445,
+          "input_tokens": 6898,
+          "output_tokens": 484,
+          "embedding_tokens": 17,
+          "system_chars": 10848,
+          "num_sources": 8,
+          "generation_cost_usd": 0.027954,
+          "retrieval_cost_usd": 3.4000000000000003e-07,
+          "total_cost_usd": 0.02795434
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 6371.672199995373,
+          "generation_latency_ms": 7685.8279000007315,
+          "total_latency_ms": 14057.500099996105,
+          "input_tokens": 6992,
+          "output_tokens": 524,
+          "embedding_tokens": 17,
+          "system_chars": 10894,
+          "num_sources": 8,
+          "generation_cost_usd": 0.028836,
+          "retrieval_cost_usd": 3.4000000000000003e-07,
+          "total_cost_usd": 0.028836340000000002
+        }
+      ]
+    },
+    {
+      "q_idx": 2,
+      "question_preview": "كم عدد أيام الإجازة السنوية المستحقة للعامل؟",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 5829.481000007945,
+          "generation_latency_ms": 8355.288499995368,
+          "total_latency_ms": 14184.769500003313,
+          "input_tokens": 7898,
+          "output_tokens": 527,
+          "embedding_tokens": 14,
+          "system_chars": 12254,
+          "num_sources": 8,
+          "generation_cost_usd": 0.031599,
+          "retrieval_cost_usd": 2.8e-07,
+          "total_cost_usd": 0.03159928
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 5827.597199997399,
+          "generation_latency_ms": 9252.528800003347,
+          "total_latency_ms": 15080.126000000746,
+          "input_tokens": 7927,
+          "output_tokens": 595,
+          "embedding_tokens": 14,
+          "system_chars": 12245,
+          "num_sources": 8,
+          "generation_cost_usd": 0.032706,
+          "retrieval_cost_usd": 2.8e-07,
+          "total_cost_usd": 0.03270628
+        }
+      ]
+    },
+    {
+      "q_idx": 3,
+      "question_preview": "ما حقوقي عند انتهاء عقدي؟",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 6770.108799995796,
+          "generation_latency_ms": 11769.59610000631,
+          "total_latency_ms": 18539.704900002107,
+          "input_tokens": 7489,
+          "output_tokens": 691,
+          "embedding_tokens": 8,
+          "system_chars": 11663,
+          "num_sources": 8,
+          "generation_cost_usd": 0.032832,
+          "retrieval_cost_usd": 1.6e-07,
+          "total_cost_usd": 0.03283216
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 6869.333199996618,
+          "generation_latency_ms": 11642.220200003067,
+          "total_latency_ms": 18511.553399999684,
+          "input_tokens": 8288,
+          "output_tokens": 691,
+          "embedding_tokens": 8,
+          "system_chars": 12930,
+          "num_sources": 8,
+          "generation_cost_usd": 0.035229,
+          "retrieval_cost_usd": 1.6e-07,
+          "total_cost_usd": 0.03522916
+        }
+      ]
+    },
+    {
+      "q_idx": 4,
+      "question_preview": "ما حقوقي عند انتهاء عقدي؟",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 6845.911699994758,
+          "generation_latency_ms": 12675.605900003575,
+          "total_latency_ms": 19521.517599998333,
+          "input_tokens": 8189,
+          "output_tokens": 788,
+          "embedding_tokens": 8,
+          "system_chars": 12758,
+          "num_sources": 8,
+          "generation_cost_usd": 0.036387,
+          "retrieval_cost_usd": 1.6e-07,
+          "total_cost_usd": 0.03638716
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 8150.396400000318,
+          "generation_latency_ms": 11171.533100001398,
+          "total_latency_ms": 19321.929500001715,
+          "input_tokens": 8794,
+          "output_tokens": 696,
+          "embedding_tokens": 8,
+          "system_chars": 13709,
+          "num_sources": 8,
+          "generation_cost_usd": 0.036822,
+          "retrieval_cost_usd": 1.6e-07,
+          "total_cost_usd": 0.03682216
+        }
+      ]
+    },
+    {
+      "q_idx": 5,
+      "question_preview": "كم نسبة الراتب المستحقة في الإجازة المرضية؟",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 7679.802899998322,
+          "generation_latency_ms": 11072.809500001313,
+          "total_latency_ms": 18752.612399999634,
+          "input_tokens": 8036,
+          "output_tokens": 805,
+          "embedding_tokens": 14,
+          "system_chars": 12465,
+          "num_sources": 8,
+          "generation_cost_usd": 0.036183,
+          "retrieval_cost_usd": 2.8e-07,
+          "total_cost_usd": 0.03618328
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 6017.907900000864,
+          "generation_latency_ms": 8194.150700001046,
+          "total_latency_ms": 14212.05860000191,
+          "input_tokens": 7940,
+          "output_tokens": 580,
+          "embedding_tokens": 14,
+          "system_chars": 12344,
+          "num_sources": 8,
+          "generation_cost_usd": 0.03252,
+          "retrieval_cost_usd": 2.8e-07,
+          "total_cost_usd": 0.03252028
+        }
+      ]
+    },
+    {
+      "q_idx": 6,
+      "question_preview": "ما عقوبة التهرب الضريبي في المملكة العربية السعودية؟",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 6274.666500001331,
+          "generation_latency_ms": 8145.277999996324,
+          "total_latency_ms": 14419.944499997655,
+          "input_tokens": 6850,
+          "output_tokens": 391,
+          "embedding_tokens": 17,
+          "system_chars": 10735,
+          "num_sources": 8,
+          "generation_cost_usd": 0.026415,
+          "retrieval_cost_usd": 3.4000000000000003e-07,
+          "total_cost_usd": 0.026415340000000002
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 6450.384200004919,
+          "generation_latency_ms": 8625.294799996482,
+          "total_latency_ms": 15075.6790000014,
+          "input_tokens": 5927,
+          "output_tokens": 402,
+          "embedding_tokens": 17,
+          "system_chars": 9280,
+          "num_sources": 8,
+          "generation_cost_usd": 0.023811,
+          "retrieval_cost_usd": 3.4000000000000003e-07,
+          "total_cost_usd": 0.02381134
+        }
+      ]
+    },
+    {
+      "q_idx": 7,
+      "question_preview": "أنا موظف في شركة خاصة، جنسيتي مصرية، وأعمل في المملكة العربية السعودية منذ 3 سنو...",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 6632.892300003732,
+          "generation_latency_ms": 13436.646699999983,
+          "total_latency_ms": 20069.539000003715,
+          "input_tokens": 7647,
+          "output_tokens": 806,
+          "embedding_tokens": 103,
+          "system_chars": 11639,
+          "num_sources": 8,
+          "generation_cost_usd": 0.035031,
+          "retrieval_cost_usd": 2.06e-06,
+          "total_cost_usd": 0.03503306
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 8077.552300004754,
+          "generation_latency_ms": 13483.022499996878,
+          "total_latency_ms": 21560.574800001632,
+          "input_tokens": 8012,
+          "output_tokens": 834,
+          "embedding_tokens": 103,
+          "system_chars": 12181,
+          "num_sources": 8,
+          "generation_cost_usd": 0.036546,
+          "retrieval_cost_usd": 2.06e-06,
+          "total_cost_usd": 0.03654806
+        }
+      ]
+    },
+    {
+      "q_idx": 8,
+      "question_preview": "أنا موظفة سعوديّة، حامل في الشهر الثامن، وأعمل في القطاع الخاصّ منذ 4 سنوات. ما ...",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 7566.535699996166,
+          "generation_latency_ms": 10902.942599997914,
+          "total_latency_ms": 18469.47829999408,
+          "input_tokens": 7264,
+          "output_tokens": 786,
+          "embedding_tokens": 53,
+          "system_chars": 11167,
+          "num_sources": 8,
+          "generation_cost_usd": 0.033582,
+          "retrieval_cost_usd": 1.06e-06,
+          "total_cost_usd": 0.03358306
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 7496.850700008508,
+          "generation_latency_ms": 11579.423099996347,
+          "total_latency_ms": 19076.273800004856,
+          "input_tokens": 7264,
+          "output_tokens": 730,
+          "embedding_tokens": 53,
+          "system_chars": 11167,
+          "num_sources": 8,
+          "generation_cost_usd": 0.032742,
+          "retrieval_cost_usd": 1.06e-06,
+          "total_cost_usd": 0.03274306
+        }
+      ]
+    },
+    {
+      "q_idx": 9,
+      "question_preview": "أنا موظف سعوديّ في عقد غير محدد المدة، خدمت 6 سنوات وأرغب في الاستقالة. ما هي مك...",
+      "runs": [
+        {
+          "run_idx": 0,
+          "retrieval_latency_ms": 7306.99569999706,
+          "generation_latency_ms": 10847.35460000229,
+          "total_latency_ms": 18154.35029999935,
+          "input_tokens": 7559,
+          "output_tokens": 788,
+          "embedding_tokens": 37,
+          "system_chars": 11694,
+          "num_sources": 8,
+          "generation_cost_usd": 0.034497,
+          "retrieval_cost_usd": 7.4e-07,
+          "total_cost_usd": 0.03449774
+        },
+        {
+          "run_idx": 1,
+          "retrieval_latency_ms": 7881.778299997677,
+          "generation_latency_ms": 10182.99630000547,
+          "total_latency_ms": 18064.774600003147,
+          "input_tokens": 7372,
+          "output_tokens": 517,
+          "embedding_tokens": 37,
+          "system_chars": 11420,
+          "num_sources": 8,
+          "generation_cost_usd": 0.029871,
+          "retrieval_cost_usd": 7.4e-07,
+          "total_cost_usd": 0.02987174
+        }
+      ]
+    }
+  ]
+}

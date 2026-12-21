@@ -1,0 +1,16 @@
+{
+  "total_clauses": 30,
+  "status_breakdown": {
+    "UNVERIFIABLE": 26,
+    "COMPLIANT": 4
+  },
+  "unverifiable_total": 26,
+  "unverifiable_by_key": {
+    "unknown": 26
+  },
+  "unverifiable_by_contract": {
+    "contract4_verified.json": 26
+  },
+  "unverifiable_by_article": {},
+  "unique_keys_count": 1
+}
