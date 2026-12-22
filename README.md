@@ -318,7 +318,7 @@ copy .streamlit\secrets.toml.example .streamlit\secrets.toml
 streamlit run src/ui/app.py
 ```
 
-Add your own API keys to `.streamlit/secrets.toml`; keys are never committed to this repository.
+Wifq needs a Supabase project (schema in `schema_reconstructed.sql`) and your own API keys in `.streamlit/secrets.toml`. Keys are never committed to this repository.
 
 ---
 
