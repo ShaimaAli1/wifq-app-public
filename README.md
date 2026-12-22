@@ -318,7 +318,7 @@ pip install -r requirements.txt
 **2. Add your keys**
 Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and fill in your own values. The one-time upload scripts read the same names from a `.env` file. Neither file is ever committed.
 **3. Build the knowledge base (once)**
-1. Create the tables in the Supabase SQL editor using [`schema_reconstructed.sql`](schema_reconstructed.sql).
+1. Create the tables in the Supabase SQL editor using [`schema_reconstructed.sql`](schema_reconstructed.sql). It was reconstructed from the code rather than exported from the live database, so review it before use.
 2. Run `python upload_v2.py`. It embeds the legal chunks from `all_chunks.jsonl` using OpenAI embeddings, and inserts them into the `law_chunks` table.
 3. Compliance thresholds (27 across 15 articles) are published in [`db/thresholds_export.json`](db/thresholds_export.json). `scripts/migration/insert_thresholds_batch.py <file.json>` inserts a reviewed batch of thresholds; its header documents the usage.
 **4. Start the app**
