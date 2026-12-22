@@ -305,24 +305,27 @@ docs/images/                     Figures used in this README
 ---
 
 <a id="run-locally"></a>
-
 ## ⚙️ Run locally
-
+Wifq runs on a **Supabase** project and your own API keys. Set up the knowledge base once, then start the app.
+**1. Install**
 ```bash
 git clone https://github.com/ShaimaAli1/wifq-app-public.git
 cd wifq-app-public
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-copy .streamlit\secrets.toml.example .streamlit\secrets.toml
+```
+**2. Add your keys**
+Copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` and fill in your own values. The one-time upload scripts read the same names from a `.env` file. Neither file is ever committed.
+**3. Build the knowledge base (once)**
+1. Create the tables in the Supabase SQL editor using [`schema_reconstructed.sql`](schema_reconstructed.sql).
+2. Run `python upload_v2.py`. It embeds the legal chunks from the JSONL knowledge-base file configured at the top of the script, using OpenAI embeddings, and inserts them into the `law_chunks` table.
+3. Compliance thresholds (27 across 15 articles) are published in [`db/thresholds_export.json`](db/thresholds_export.json). `scripts/migration/insert_thresholds_batch.py <file.json>` inserts a reviewed batch of thresholds; its header documents the usage.
+**4. Start the app**
+```bash
 streamlit run src/ui/app.py
 ```
-
-Wifq needs a Supabase project (schema in `schema_reconstructed.sql`) and your own API keys in `.streamlit/secrets.toml`. Keys are never committed to this repository.
-
----
-
-<a id="author"></a>
+---<a id="author"></a>
 
 ## 👩‍💻 Author
 
