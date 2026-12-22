@@ -6,6 +6,7 @@ from openai import OpenAI
 from supabase import create_client
 
 load_dotenv()
+JSONL_FILE = "all_chunks.jsonl"
 
 # =========== بيانات الاتصال ===========
 SUPABASE_URL = os.getenv("SUPABASE_URL")
