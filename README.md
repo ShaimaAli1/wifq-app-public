@@ -1,19 +1,41 @@
 <div align="center">
 
-<img src="src/ui/assets/logo.png" alt="Wifq logo" width="200">
+<img src="src/ui/assets/logo.png" alt="Wifq logo" width="190">
 
 <h1>وِفق · Wifq</h1>
 
-<h3>Arabic Legal AI for Saudi Labor Law &amp; Contract Analysis</h3>
+<h3>Statute-grounded Arabic legal AI for Saudi Labor Law</h3>
+
+<p>Legal question answering &nbsp;·&nbsp; Clause-level contract compliance &nbsp;·&nbsp; Principled abstention</p>
 
 <p>
-  <a href="https://wifq-app.streamlit.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-Try%20Wifq-E69A1B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo"></a>
+  <a href="https://wifq-app.streamlit.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-Try%20Wifq-E69A1B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo"></a>
   <img src="https://img.shields.io/badge/Python-3.x-1B6B2F?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Streamlit-App-1B6B2F?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/RAG-Arabic%20NLP-B5A55A?style=for-the-badge" alt="RAG">
+  <img src="https://img.shields.io/badge/RAG-Arabic%20NLP-B5A55A?style=for-the-badge" alt="RAG and Arabic NLP">
 </p>
 
-<h3><a href="https://wifq-app.streamlit.app">🚀 Try it now · جرّب المنصة الآن</a></h3>
+<p>
+  <img src="https://img.shields.io/badge/Golden%20Set-9%2F9%20passed-1B6B2F?style=flat-square" alt="Golden set 9/9">
+  <img src="https://img.shields.io/badge/Expert%20Review-0%20incorrect%20of%2045-1B6B2F?style=flat-square" alt="Expert review: 0 incorrect of 45">
+  <img src="https://img.shields.io/badge/Reproducibility-65%2F65%20byte--identical-B5A55A?style=flat-square" alt="Reproducibility 65/65">
+  <img src="https://img.shields.io/badge/Faithfulness-0.81-B5A55A?style=flat-square" alt="Faithfulness 0.81">
+  <img src="https://img.shields.io/badge/Latency-17.5%20s-E69A1B?style=flat-square" alt="Latency 17.5 s">
+  <img src="https://img.shields.io/badge/Cost-%240.032%20per%20query-E69A1B?style=flat-square" alt="Cost $0.032 per query">
+</p>
+
+<p>
+  <a href="#features"><b>Features</b></a> &nbsp;·&nbsp;
+  <a href="#try-it"><b>Try it</b></a> &nbsp;·&nbsp;
+  <a href="#architecture"><b>Architecture</b></a> &nbsp;·&nbsp;
+  <a href="#results"><b>Results</b></a> &nbsp;·&nbsp;
+  <a href="#run-locally"><b>Run locally</b></a> &nbsp;·&nbsp;
+  <a href="#author"><b>Author</b></a>
+</p>
+
+<h3><a href="https://wifq-app.streamlit.app">🚀 Open the platform · جرّب المنصة الآن</a></h3>
+
+<img src="docs/images/evaluation-at-a-glance.png" alt="Evaluation at a glance: golden set 9/9, 0 incorrect expert verdicts, 100% reproducibility, 241 clauses extracted, faithfulness 0.81, 17.5 s per query, best model Claude Sonnet 4" width="820">
 
 </div>
 
@@ -21,32 +43,41 @@
 
 ## ✨ What is Wifq?
 
-**Wifq** is an Arabic legal assistant built on Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs). It answers questions grounded in the **Saudi Labor Law**, its **Implementing Regulations**, and annexes, and it analyzes employment contracts clause by clause.
+**Wifq** is an Arabic legal information platform for the **Saudi Labor Law**. It combines retrieval-augmented generation (RAG) with a three-layer compliance engine to do two things:
+
+- **Answer labor-law questions** with answers grounded in, and cited to, the actual articles of the Law, its Executive Regulations, and the ministerial appendices.
+- **Check employment contracts clause by clause** and flag provisions that fall below the legal minimum.
+
+When the knowledge base cannot support an answer, Wifq **refuses instead of guessing**.
 
 <div dir="rtl">
 
-**وِفق** منصّة عربية تعتمد على توليد معزَّز بالاسترجاع (RAG) ونماذج لغوية كبيرة (LLMs) للإجابة عن أسئلة **نظام العمل السعودي** ولائحته التنفيذية وملاحقه بالاستناد إلى مواده، وتحليل **عقود العمل** بندًا بندًا.
+**وِفق** منصّة عربية للمعلومات القانونية في **نظام العمل السعودي**. تجمع بين التوليد المعزَّز بالاسترجاع (RAG) ومحرّك امتثال من ثلاث طبقات لتحقيق أمرين: الإجابة عن أسئلة نظام العمل **بإسناد صريح إلى مواد النظام ولائحته التنفيذية وملاحقه**، وفحص **عقود العمل بندًا بندًا** لكشف ما يقلّ عن الحدّ النظامي. وحين لا يكفي السند تمتنع المنصة عن الإجابة بدل أن تخمّن.
 
 </div>
 
 ---
 
+<a id="features"></a>
+
 ## 🧩 Features
 
 <table>
   <tr>
-    <td align="center" width="33%">💬<br><b>Legal Q&amp;A</b><br><sub>أسئلة وأجوبة قانونية مستندة إلى مواد النظام</sub></td>
-    <td align="center" width="33%">📄<br><b>Contract Analysis</b><br><sub>ارفع عقدك وحلّله بندًا بندًا</sub></td>
-    <td align="center" width="33%">✅<br><b>Compliance Verdicts</b><br><sub>أحكام توافق لكل بند مع النظام</sub></td>
+    <td align="center" width="33%">💬<br><b>Statute-grounded Q&amp;A</b><br><sub>إجابات مستندة إلى مواد النظام مع إسناد للمصدر</sub></td>
+    <td align="center" width="33%">📄<br><b>Contract analysis</b><br><sub>ارفع عقدك ليُقسَّم ويُحلَّل بندًا بندًا</sub></td>
+    <td align="center" width="33%">⚖️<br><b>Three-layer compliance</b><br><sub>تحقّق حتمي + مواءمة دلالية + استدلال لغوي</sub></td>
   </tr>
   <tr>
-    <td align="center">🧮<br><b>End-of-Service Calculator</b><br><sub>حاسبة مكافأة نهاية الخدمة</sub></td>
-    <td align="center">📚<br><b>Grounded Citations</b><br><sub>إسناد الإجابات إلى المواد النظامية</sub></td>
-    <td align="center">🛡️<br><b>Abstention Awareness</b><br><sub>الامتناع عن الإجابة عند غياب السند</sub></td>
+    <td align="center">📚<br><b>Source hierarchy</b><br><sub>نظام العمل ثم اللائحة ثم الملاحق</sub></td>
+    <td align="center">🛡️<br><b>Principled abstention</b><br><sub>الامتناع عن الإجابة بدل الاختلاق</sub></td>
+    <td align="center">🧮<br><b>End-of-service calculator</b><br><sub>حاسبة مكافأة نهاية الخدمة</sub></td>
   </tr>
 </table>
 
 ---
+
+<a id="try-it"></a>
 
 ## 🚀 Try it in 3 steps
 
@@ -56,7 +87,9 @@
 
 <div dir="rtl">
 
-١. 🌐 افتح رابط المنصة · ٢. 🎛️ اختر الوضع: سؤال قانوني أو تحليل عقد · ٣. 📎 اسأل أو ارفع عقدك واحصل على مراجعة للبنود
+1. 🌐 افتح رابط المنصة
+2. 🎛️ اختر الوضع: سؤال قانوني أو تحليل عقد
+3. 📎 اسأل، أو ارفع عقدك واحصل على مراجعة للبنود
 
 </div>
 
@@ -64,60 +97,214 @@
 
 ---
 
-## 🧠 How it works
+<a id="architecture"></a>
 
-```mermaid
-flowchart LR
-    A([Question or Contract]) --> B[Clause Segmentation]
-    B --> C[Retrieval over Saudi Labor Law]
-    C --> D[LLM Reasoning]
-    D --> E[Compliance Verifier]
-    E --> F([Cited Answer / Verdicts])
+## 🧠 Architecture
 
-    classDef green fill:#1B6B2F,stroke:#1B6B2F,color:#fff
-    classDef gold fill:#B5A55A,stroke:#B5A55A,color:#fff
-    classDef orange fill:#E69A1B,stroke:#E69A1B,color:#fff
-    class A,F orange
-    class B,C green
-    class D,E gold
-```
+<table>
+  <tr>
+    <td width="36%" align="center">
+      <img src="docs/images/architecture.png" alt="Six-layer RAG pipeline: data, context enrichment, query expansion, retrieval, source-hierarchy ranking, generation" width="290">
+    </td>
+    <td>
 
-**Knowledge base:** Saudi Labor Law, Implementing Regulations, and Annexes 1–5, chunked per article for precise retrieval.
+**Six-layer RAG pipeline**
+
+1. **Data** — 530 structured legal segments
+2. **Context enrichment** — enriches the query before search
+3. **Query expansion** — LLM variants and legal aliases
+4. **Retrieval** — semantic (vector) and lexical (inverted index) search, fused
+5. **Source-hierarchy ranking** — Labor Law › Regulations › Appendices
+6. **Generation** — a cited legal response
+
+Contracts take a second path: **segmentation → clause-to-article linking → three-layer compliance → unified report** (see below).
+
+</td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📥 Data extraction — from PDF to a structured knowledge base</b></summary>
+
+<br>
+
+<p align="center"><img src="docs/images/data-extraction.png" alt="Data extraction pipeline: PDF input, AI-Fahem OCR, character-level verification, manual correction, structured JSONL knowledge base" width="780"></p>
+
+Legal PDFs are processed with AI-Fahem OCR, checked character by character against a reference text (producing a discrepancy report), then manually corrected before they become the structured JSONL knowledge base (`all_chunks.jsonl`).
+
+</details>
+
+<details>
+<summary><b>🗂️ Knowledge base — 530 hierarchical, annotated chunks</b></summary>
+
+<br>
+
+<p align="center"><img src="docs/images/knowledge-base.png" alt="Knowledge base composition: Saudi Labor Law, Executive Regulations, Ministerial Appendices, sub-chunks" width="780"></p>
+
+| Source | Chunks |
+|:--|--:|
+| Saudi Labor Law (245 articles + 4 *mukarrar* provisions) | 249 |
+| Executive Regulations (37 articles + 5 *mukarrar* provisions) | 42 |
+| Ministerial Appendices (including 4 contract templates) | 223 |
+| Sub-chunks (long articles partitioned across tiers) | 16 |
+| **Total** | **530** |
+
+Each chunk carries five groups of metadata:
+
+<p align="center"><img src="docs/images/metadata-schema.png" alt="Metadata schema: core identification, structural hierarchy, cross-reference and linking, search optimization, amendment tracking" width="640"></p>
+
+</details>
+
+<details>
+<summary><b>🔎 Hybrid retrieval — semantic + lexical, fused and filtered</b></summary>
+
+<br>
+
+<p align="center"><img src="docs/images/hybrid-retrieval.png" alt="Hybrid retrieval: query expansion, semantic and lexical search, score fusion, strong-confidence filter, ranked evidence set" width="480"></p>
+
+- **Semantic search:** cosine similarity over dense embeddings, threshold 0.3, up to 8 segments per query variant.
+- **Lexical search:** full-text `tsvector` with a GIN inverted index, for exact terminology and proper nouns.
+- **Score fusion:** +0.1 confidence boost when both agree (capped at 1.0); a 0.45 baseline for lexical-only matches.
+- **Strong-confidence filter:** threshold 0.35, with a graceful fallback to the ranked set.
+
+</details>
+
+<details>
+<summary><b>📄 Contract analysis pipeline</b></summary>
+
+<br>
+
+<p align="center"><img src="docs/images/contract-analysis.png" alt="Contract analysis pipeline: clause segmentation, clause-to-article linking, three-layer compliance verification, unified report" width="640"></p>
+
+</details>
+
+<details>
+<summary><b>⚖️ Three-layer hybrid compliance — deterministic first, language model last</b></summary>
+
+<br>
+
+<p align="center"><img src="docs/images/three-layer-compliance.png" alt="Three-layer compliance: deterministic verification, semantic alignment, LLM-based reasoning, unified compliance report" width="600"></p>
+
+- **Layer 1 — Deterministic:** numeric comparison against legislatively grounded thresholds. Verdicts: `COMPLIANT`, `NON_COMPLIANT`, `UNVERIFIABLE`.
+- **Layer 2 — Semantic alignment:** dense retrieval of statutorily aligned articles; bridges the deterministic and generative regimes.
+- **Layer 3 — LLM reasoning:** synthesis under non-assistive constraints, with an anti-overclaiming guard enforced via the prompt.
+- **Coverage:** 27 thresholds across 15 articles. Clauses Layer 1 cannot verify are marked `UNVERIFIABLE` and handed down to Layer 2 (graded degradation).
+
+</details>
 
 ---
 
-## 🛠️ Tech Stack
+<a id="results"></a>
 
-<p>
-  <img src="https://img.shields.io/badge/Python-1B6B2F?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Streamlit-1B6B2F?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/RAG-B5A55A?style=flat-square" alt="RAG">
-  <img src="https://img.shields.io/badge/LLMs-B5A55A?style=flat-square" alt="LLMs">
-  <img src="https://img.shields.io/badge/Arabic%20NLP-E69A1B?style=flat-square" alt="Arabic NLP">
-  <img src="https://img.shields.io/badge/RAGAS%20Evaluation-E69A1B?style=flat-square" alt="RAGAS">
-</p>
+## 📊 Results
+
+### Golden-set evaluation
+
+9 questions (6 binary tests and 3 complex scenarios) testing article retrieval, source hierarchy, personalization, numerical fidelity, and principled refusal.
+
+| Metric | Result |
+|:--|:--|
+| Pass rate | **100%** (9/9) |
+| Binary tests | **6 / 6** |
+| Complex scenarios | **79.5%** · **84.2%** · **95.3%** |
+
+### Expert legal validation
+
+Five independent legal experts rated all 9 responses on a three-point scale.
+
+| Expert | Correct | Partially correct | Incorrect |
+|:--|:-:|:-:|:-:|
+| Expert 1 | 5 | 4 | 0 |
+| Expert 2 | 6 | 3 | 0 |
+| Expert 3 | 9 | 0 | 0 |
+| Expert 4 | 9 | 0 | 0 |
+| Expert 5 | 5 | 4 | 0 |
+| **Total (45 verdicts)** | **34 (75.6%)** | **11 (24.4%)** | **0 (0%)** |
+
+Zero responses were judged incorrect, and four responses (Q1, Q2, Q5, Q6) were rated correct by all five experts.
+
+### Which model generates the answers?
+
+Identical retrieval for every model, so the generation model is the only variable.
+
+| Model | Score (0–10) | |
+|:--|:-:|:--|
+| **Claude Sonnet 4** ✅ | **9.0** | `█████████░` |
+| GPT-4o | 8.5 | `████████▌░` |
+| Gemini 2.5 Flash | 5.7 | `██████░░░░` |
+
+Claude Sonnet 4 was selected for production. GPT-4o and Gemini underperformed on numerical reasoning and on respecting the source hierarchy.
+
+### Real-world contract compliance
+
+| Measure | Value |
+|:--|:--|
+| Contracts | 9 Qiwa contracts |
+| Clauses | 241 extracted · 147 evaluated |
+| Compliant clauses | **79** (53.7%) |
+| Violations detected | **2** |
+| External validation | 13 contracts run through Wifq |
+
+| Article | Violation detected |
+|:--|:--|
+| Article 151 | Maternity leave below the legal minimum (10 vs. 12 weeks) |
+| Article 75 | Notice period below the legal minimum (30 vs. 60 days) |
+
+### Reproducibility, quality, and cost
+
+| Category | Measurement |
+|:--|:--|
+| 🔁 Determinism | SHA-256 byte-identical outputs · **65 / 65** tests passed (100%) |
+| 🛡️ Abstention | **44.9%** abstention rate: principled refusal, no fabrication |
+| ✅ Quality (RAGAS) | Faithfulness **0.81** (median 1.00) · Precision 0.40 · Recall 0.67 |
+| ⚡ Latency | **17.5 s** mean · P95 20.1 s |
+| 💰 Cost | **$0.032** per query (≈ 0.12 SAR) |
+
+Raw outputs are reproducible from [`src/evaluation/outputs`](src/evaluation/outputs).
+
+### Known limitations
+
+- **Bounded compliance coverage:** Layer 1 covers 27 thresholds across 15 articles only.
+- **No gold-standard verdict corpus:** full precision, recall, and F1 for contract compliance are not available.
+- **Retrieval noise:** context precision is 0.40, because adjacent chunks are included.
+- **Small evaluation scale:** 9 Qiwa contracts, so results are not statistically generalizable.
+- **Commercial-model dependency:** cost and API risk; no open-source Arabic alternative was tested.
 
 ---
 
-## 📊 Evaluation
+## 🛠️ Tech stack
 
-The platform is evaluated on answer quality (**RAGAS**), **abstention behavior**, and **latency and cost**. Reproducible outputs are in [`src/evaluation/outputs`](src/evaluation/outputs).
+| Layer | Choice |
+|:--|:--|
+| Language & UI | ![Python](https://img.shields.io/badge/Python-1B6B2F?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1B6B2F?style=flat-square&logo=streamlit&logoColor=white) |
+| Retrieval | Hybrid semantic + lexical (`tsvector` / GIN), hierarchy-aware ranking |
+| Generation | Claude Sonnet 4, chosen after a three-model comparison |
+| Compliance | Deterministic thresholds + semantic alignment + LLM reasoning |
+| Evaluation | RAGAS, golden set, expert review, SHA-256 reproducibility checks |
 
 ---
 
-## 🗂️ Project Structure
+## 🗂️ Project structure
 
 ```text
 src/
-├── calc/          End-of-service calculator
-├── evaluation/    RAGAS, abstention, latency and cost
-├── prompts/       System prompts
-├── rag/           Retrieval and generation pipelines
-└── ui/            Streamlit app, screens, components
-all_chunks.jsonl   Article-level knowledge base
+├── calc/                        End-of-service calculator
+├── evaluation/                  RAGAS, abstention, latency and cost (outputs/ included)
+├── prompts/                     System prompts
+├── rag/                         Retrieval and generation pipelines
+└── ui/                          Streamlit app, screens, components
+all_chunks.jsonl                 Article-level knowledge base (530 chunks)
+compliance_verifier.py           Compliance verification
+clause_segmentation_pdf.py       Contract clause segmentation
+clause_rag_linker.py             Clause-to-article linking
+golden_set_runner.py             Golden-set evaluation
+reproducibility_check.py         Reproducibility check
+docs/images/                     Figures used in this README
 ```
 
 ---
+
+<a id="run-locally"></a>
 
 ## ⚙️ Run locally
 
@@ -131,13 +318,25 @@ copy .streamlit\secrets.toml.example .streamlit\secrets.toml
 streamlit run src/ui/app.py
 ```
 
-Add your own API keys in `.streamlit/secrets.toml`.
+Add your own API keys to `.streamlit/secrets.toml`; keys are never committed to this repository.
 
 ---
 
+<a id="author"></a>
+
 ## 👩‍💻 Author
 
-Designed, built, and deployed by **Shaima Ali** ([@ShaimaAli1](https://github.com/ShaimaAli1)). The complete implementation of the platform was carried out by Shaima.
+<table>
+  <tr>
+    <td>
+
+**Shaima Ali** · [@ShaimaAli1](https://github.com/ShaimaAli1)
+
+The complete implementation of the platform was carried out by Shaima.
+
+</td>
+  </tr>
+</table>
 
 ---
 
@@ -155,8 +354,9 @@ Wifq provides general informational guidance and is **not** a substitute for pro
 
 ## 📄 Citation
 
-Developed within the M.Sc. research project at Al-Baha University:
-*Automated Arabic Legal Information: An NLP- and LLM-Based Platform for Saudi Labor Law and Contract Analysis.*
+Developed as a research project at the Faculty of Computing and Information, Al-Baha University, supervised by Dr. Abdulkareem Alzahrani:
+
+*Automated Arabic Legal Information: An NLP- and LLM-based Platform for Saudi Labor Law and Contract Analysis.*
 
 <div align="center">
 
