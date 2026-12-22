@@ -35,8 +35,6 @@
 
 <h3><a href="https://wifq-app.streamlit.app">🚀 Open the platform · جرّب المنصة الآن</a></h3>
 
-<img src="docs/images/evaluation-at-a-glance.png" alt="Evaluation at a glance: golden set 9/9, 0 incorrect expert verdicts, 100% reproducibility, 241 clauses extracted, faithfulness 0.81, 17.5 s per query, best model Claude Sonnet 4" width="820">
-
 </div>
 
 ---
